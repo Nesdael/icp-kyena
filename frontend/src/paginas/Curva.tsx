@@ -1,5 +1,5 @@
 import type { Datos } from "../../../backend/src/tipos";
-import { fechaCorta, num, pesos, semanaActual } from "../calculos";
+import { fechaCorta, num, semanaActual } from "../calculos";
 
 const ANCHO = 1000;
 const ALTO = 320;
@@ -55,16 +55,13 @@ export default function Curva({ datos, corte }: { datos: Datos; corte: string })
       </section>
 
       <section className="panel">
-        <div className="panel-titulo">
-          <h2>Plan semanal</h2>
-          <span>Presupuesto M1C con 10% VUCA: {pesos(curva.reduce((suma, s) => suma + s.presupuesto, 0))}</span>
-        </div>
+        <div className="panel-titulo"><h2>Plan semanal</h2></div>
         <div className="tabla-contenedor">
           <table>
             <thead>
               <tr>
                 <th>Semana</th><th>Fechas</th><th className="der">Meta</th><th className="der">Acumulado</th>
-                <th className="der">Activos</th><th className="der">Presupuesto M1C</th><th>Hito y foco</th>
+                <th className="der">Activos</th>
               </tr>
             </thead>
             <tbody>
@@ -78,8 +75,6 @@ export default function Curva({ datos, corte }: { datos: Datos; corte: string })
                   <td className="der">{num(s.nuevos)}</td>
                   <td className="der"><strong>{num(s.acum)}</strong></td>
                   <td className="der">{s.real === null ? "Sin dato" : num(s.real)}</td>
-                  <td className="der">{pesos(s.presupuesto)}</td>
-                  <td><strong>{s.hito}</strong><p className="nota">{s.foco}</p></td>
                 </tr>
               ))}
             </tbody>

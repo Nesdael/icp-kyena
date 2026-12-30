@@ -25,7 +25,6 @@ export const fechaLarga = (f: string) => (f ? `${fechaCorta(f)} ${f.slice(0, 4)}
 export const num = (n: number) => n.toLocaleString("es-CO", { useGrouping: true });
 export const pct = (n: number) => `${(n * 100).toLocaleString("es-CO", { maximumFractionDigits: 1 })}%`;
 
-export const pesos = (n: number) => `$${num(n)}`;
 export const promedio = (lista: number[]) => lista.reduce((a, b) => a + b, 0) / Math.max(lista.length, 1);
 
 // ---------- Semanas ----------

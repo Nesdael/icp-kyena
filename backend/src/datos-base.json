@@ -187,10 +187,7 @@
       "festivo": "Ninguno",
       "nuevos": 100,
       "acum": 100,
-      "real": 143,
-      "hito": "Hito 1 (100)",
-      "presupuesto": 0,
-      "foco": "Piloto Villas de la Cordialidad (276 con. / 143 act.)"
+      "real": 143
     },
     {
       "semNum": 2,
@@ -200,10 +197,7 @@
       "festivo": "Vie 25 Dic (Navidad)",
       "nuevos": 250,
       "acum": 350,
-      "real": 241,
-      "hito": "Hito 2 (350)",
-      "presupuesto": 0,
-      "foco": "Plan choque 133 pend. + M1C #1 (Jue 24: comités)"
+      "real": 241
     },
     {
       "semNum": 3,
@@ -213,10 +207,7 @@
       "festivo": "Vie 01 Ene (Año Nuevo)",
       "nuevos": 280,
       "acum": 630,
-      "real": null,
-      "hito": "Ruta Tramo Base",
-      "presupuesto": 880000,
-      "foco": "Crucero 4 gestores + M1C #2 + WCAG (Jue 31: comités)"
+      "real": null
     },
     {
       "semNum": 4,
@@ -226,10 +217,7 @@
       "festivo": "Ninguno",
       "nuevos": 280,
       "acum": 910,
-      "real": null,
-      "hito": "Hito 3 (750 Base)",
-      "presupuesto": 880000,
-      "foco": "Cruce 750 hogares + inicio Tramo Variable + M1C #3"
+      "real": null
     },
     {
       "semNum": 5,
@@ -239,10 +227,7 @@
       "festivo": "Lun 11 Ene (Reyes)",
       "nuevos": 280,
       "acum": 1190,
-      "real": null,
-      "hito": "Tramo Variable",
-      "presupuesto": 880000,
-      "foco": "Expansión nuevos sectores + M1C #4 + recuperaciones"
+      "real": null
     },
     {
       "semNum": 6,
@@ -252,10 +237,7 @@
       "festivo": "Ninguno",
       "nuevos": 280,
       "acum": 1470,
-      "real": null,
-      "hito": "Hito 4 (1.200)",
-      "presupuesto": 880000,
-      "foco": "Velocidad crucero + calificación 15% + M1C #5"
+      "real": null
     },
     {
       "semNum": 7,
@@ -265,10 +247,7 @@
       "festivo": "Ninguno",
       "nuevos": 30,
       "acum": 1500,
-      "real": null,
-      "hito": "Hito 5 (1.500)",
-      "presupuesto": 880000,
-      "foco": "Cierre 1.500 + colchón 250 cupos 1er login + M1C #6"
+      "real": null
     },
     {
       "semNum": 8,
@@ -278,10 +257,7 @@
       "festivo": "Ninguno",
       "nuevos": 0,
       "acum": 1500,
-      "real": null,
-      "hito": "Cierre y Facturación",
-      "presupuesto": 880000,
-      "foco": "Conciliación actas K-YENA, certificados e Informes Finales"
+      "real": null
     }
   ]
 }

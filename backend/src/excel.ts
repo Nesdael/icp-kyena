@@ -127,9 +127,6 @@ function leerCurva(filasHoja: Fila[]): SemanaCurva[] {
       nuevos,
       acum,
       real: numero(f.Real_Activos_Moodle),
-      hito: texto(f.Hito),
-      presupuesto: numero(f.Presupuesto_M1C_VUCA) ?? 0,
-      foco: texto(f.Foco_Operativo),
     };
   });
 }

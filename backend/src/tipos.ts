@@ -29,9 +29,6 @@ export interface SemanaCurva {
   nuevos: number;
   acum: number;
   real: number | null;
-  hito: string;
-  presupuesto: number;
-  foco: string;
 }
 
 export interface Ruta { ruta: string; inscritos: number; color: string }
