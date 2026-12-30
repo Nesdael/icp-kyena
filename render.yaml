@@ -1,0 +1,17 @@
+# Lo que Render crea para publicar el tablero (todo en plan gratis)
+services:
+  - type: web
+    name: icp-kyena
+    runtime: node
+    plan: free
+    region: virginia
+    branch: main
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CLAVE # contraseña del equipo; Render la genera y se ve en Environment
+        generateValue: true
+      # GOOGLE_SHEET_ID y GOOGLE_CREDENCIALES se agregan a mano en Environment

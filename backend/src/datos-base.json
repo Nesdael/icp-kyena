@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "projectName": "Programa: Internet con Propósito • K-YENA S.A.S. & RIWI BARRANQUILLA S.A.S.",
+    "projectStart": "2026-12-14",
+    "cutoffDate": "2026-12-21",
+    "totalWeeks": 8,
+    "faseActual": "Activación Territorial",
+    "otrosiEstado": "Logrado / En Trámite",
+    "pmoResponsable": "Cristian Parra",
+    "metaHogares": 1500,
+    "conectadosActual": 634,
+    "activosMoodleActual": 241,
+    "usuariosInscritosCurso": 264,
+    "slaConsultasPct": 0.982,
+    "slaConsultasMeta": "Meta: ≤ 2 días háb. (Cláus. 4.3)",
+    "slaConsultasBadge": "≤ 48h hábiles",
+    "equipoActivos": 6,
+    "equipoTotal": 6,
+    "equipoDetalle": "1 PM • 1 E-Learning • 4 Gestores",
+    "equipoBadge": "100% Dedicado",
+    "usuariosRegistrados": 910
+  },
+  "rutas": [
+    {
+      "ruta": "IA aplicada a la productividad",
+      "inscritos": 86,
+      "color": "Azul"
+    },
+    {
+      "ruta": "Emprendimiento y negocios digitales",
+      "inscritos": 100,
+      "color": "Dorado"
+    },
+    {
+      "ruta": "Hospitalidad y servicio al visitante",
+      "inscritos": 78,
+      "color": "Verde"
+    }
+  ],
+  "cl3": [
+    {
+      "num": "3.1",
+      "entregable": "Plataforma Moodle Configurada",
+      "avance": 1.0,
+      "estado": "APROBADO",
+      "observacion": "Cursos instalados, probados y disponibles"
+    },
+    {
+      "num": "3.2",
+      "entregable": "Módulo Introductorio Común 10h",
+      "avance": 1.0,
+      "estado": "APROBADO",
+      "observacion": "Actividades prácticas y evidencias listas"
+    },
+    {
+      "num": "3.3",
+      "entregable": "Material Instruccional (9 Cursos)",
+      "avance": 1.0,
+      "estado": "APROBADO",
+      "observacion": "36 guías, 36 videos, 576 ítems, 18 fichas, 9 cierres"
+    },
+    {
+      "num": "3.4",
+      "entregable": "Registro de Beneficiarios y Actividad",
+      "avance": 0.46,
+      "estado": "EN PROCESO",
+      "observacion": "241 activos con tracking según ritmo de conexión"
+    },
+    {
+      "num": "3.5",
+      "entregable": "Informes Mensuales e Informe Final",
+      "avance": 0.33,
+      "estado": "EN PROCESO",
+      "observacion": "Informe 1 radicado, reportes semanales vigentes"
+    },
+    {
+      "num": "3.6",
+      "entregable": "Microcertificaciones y Sello",
+      "avance": 1.0,
+      "estado": "APROBADO",
+      "observacion": "3 terminaron Introductorio, sin emisión masiva aún"
+    }
+  ],
+  "slas": [
+    {
+      "indicador": "SLA Respuesta Consultas (≤ 2 días hábiles)",
+      "avance": 0.982,
+      "etiqueta": "98,2%",
+      "detalle": "Promedio: 14,5h • Meta contractual ≤ 48h",
+      "color": "Verde"
+    },
+    {
+      "indicador": "Calificación 15% Curso (2 ent., rúbrica 4 crit.)",
+      "avance": 1.0,
+      "etiqueta": "Conforme",
+      "detalle": "Promedio: 22,1h • 0 entregas pendientes",
+      "color": "Verde"
+    },
+    {
+      "indicador": "Cierre de Recuperaciones (2 sem. curso sig.)",
+      "avance": 1.0,
+      "etiqueta": "100%",
+      "detalle": "En término • Control continuo en Moodle",
+      "color": "Verde"
+    },
+    {
+      "indicador": "Alertas de Inactividad y Dedicación Moodle",
+      "avance": 0.743,
+      "etiqueta": "Activo",
+      "detalle": "Seguimiento diario por Gestores Territoriales",
+      "color": "Verde"
+    },
+    {
+      "indicador": "Bloqueo de Certificados con Pendientes",
+      "avance": 1.0,
+      "etiqueta": "Config.",
+      "detalle": "Validación automática activa en Moodle",
+      "color": "Verde"
+    }
+  ],
+  "gob": [
+    {
+      "item": "Cristian Parra",
+      "subtitulo": "Project Manager",
+      "badge": "Activo",
+      "color": "Verde"
+    },
+    {
+      "item": "Néstor Durán",
+      "subtitulo": "Analista E-Learning",
+      "badge": "Activo",
+      "color": "Verde"
+    },
+    {
+      "item": "4 Gestores Territoriales",
+      "subtitulo": "Erick R., Luis F., Marcela M., María B.",
+      "badge": "6/6 Campo",
+      "color": "Verde"
+    },
+    {
+      "item": "Seguridad Social y Parafiscales",
+      "subtitulo": "100% Al Día (Certificación vigente)",
+      "badge": "100% Al Día",
+      "color": "Verde"
+    },
+    {
+      "item": "Garantías y Pólizas Espejo",
+      "subtitulo": "Anexo Otrosí en trámite (En revisión)",
+      "badge": "Cumplido",
+      "color": "Verde"
+    },
+    {
+      "item": "Protección de Datos Ley 1581",
+      "subtitulo": "100% Cumplido (Habeas Data)",
+      "badge": "Cumplido",
+      "color": "Verde"
+    }
+  ],
+  "barreras": [
+    {
+      "barrera": "Cambio de contraseña",
+      "descripcion": "Mejora aprobada por K-YENA (trazabilidad activa antes/después).",
+      "estado": "Aprobada"
+    },
+    {
+      "barrera": "Landing Page",
+      "descripcion": "En mitigación con inducción guiada en campo.",
+      "estado": "En mitigación"
+    },
+    {
+      "barrera": "Apartamentos a Puerta cerrada",
+      "descripcion": "Seguimiento en campo en jornadas extendidas (sin formalizar).",
+      "estado": "En gestión"
+    },
+    {
+      "barrera": "Errores en cédulas",
+      "descripcion": "En depuración y escalamiento a base K-YENA.",
+      "estado": "En depuración"
+    }
+  ],
+  "curva": [
+    {
+      "semNum": 1,
+      "semana": "Semana 1",
+      "inicio": "2026-12-14",
+      "fin": "2026-12-20",
+      "festivo": "Ninguno",
+      "nuevos": 100,
+      "acum": 100,
+      "real": 143,
+      "hito": "Hito 1 (100)",
+      "presupuesto": 0,
+      "foco": "Piloto Villas de la Cordialidad (276 con. / 143 act.)"
+    },
+    {
+      "semNum": 2,
+      "semana": "Semana 2",
+      "inicio": "2026-12-21",
+      "fin": "2026-12-27",
+      "festivo": "Vie 25 Dic (Navidad)",
+      "nuevos": 250,
+      "acum": 350,
+      "real": 241,
+      "hito": "Hito 2 (350)",
+      "presupuesto": 0,
+      "foco": "Plan choque 133 pend. + M1C #1 (Jue 24: comités)"
+    },
+    {
+      "semNum": 3,
+      "semana": "Semana 3",
+      "inicio": "2026-12-28",
+      "fin": "2027-01-03",
+      "festivo": "Vie 01 Ene (Año Nuevo)",
+      "nuevos": 280,
+      "acum": 630,
+      "real": null,
+      "hito": "Ruta Tramo Base",
+      "presupuesto": 880000,
+      "foco": "Crucero 4 gestores + M1C #2 + WCAG (Jue 31: comités)"
+    },
+    {
+      "semNum": 4,
+      "semana": "Semana 4",
+      "inicio": "2027-01-04",
+      "fin": "2027-01-10",
+      "festivo": "Ninguno",
+      "nuevos": 280,
+      "acum": 910,
+      "real": null,
+      "hito": "Hito 3 (750 Base)",
+      "presupuesto": 880000,
+      "foco": "Cruce 750 hogares + inicio Tramo Variable + M1C #3"
+    },
+    {
+      "semNum": 5,
+      "semana": "Semana 5",
+      "inicio": "2027-01-11",
+      "fin": "2027-01-17",
+      "festivo": "Lun 11 Ene (Reyes)",
+      "nuevos": 280,
+      "acum": 1190,
+      "real": null,
+      "hito": "Tramo Variable",
+      "presupuesto": 880000,
+      "foco": "Expansión nuevos sectores + M1C #4 + recuperaciones"
+    },
+    {
+      "semNum": 6,
+      "semana": "Semana 6",
+      "inicio": "2027-01-18",
+      "fin": "2027-01-24",
+      "festivo": "Ninguno",
+      "nuevos": 280,
+      "acum": 1470,
+      "real": null,
+      "hito": "Hito 4 (1.200)",
+      "presupuesto": 880000,
+      "foco": "Velocidad crucero + calificación 15% + M1C #5"
+    },
+    {
+      "semNum": 7,
+      "semana": "Semana 7",
+      "inicio": "2027-01-25",
+      "fin": "2027-01-31",
+      "festivo": "Ninguno",
+      "nuevos": 30,
+      "acum": 1500,
+      "real": null,
+      "hito": "Hito 5 (1.500)",
+      "presupuesto": 880000,
+      "foco": "Cierre 1.500 + colchón 250 cupos 1er login + M1C #6"
+    },
+    {
+      "semNum": 8,
+      "semana": "Semana 8",
+      "inicio": "2027-02-01",
+      "fin": "2027-02-07",
+      "festivo": "Ninguno",
+      "nuevos": 0,
+      "acum": 1500,
+      "real": null,
+      "hito": "Cierre y Facturación",
+      "presupuesto": 880000,
+      "foco": "Conciliación actas K-YENA, certificados e Informes Finales"
+    }
+  ]
+}
