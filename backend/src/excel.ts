@@ -1,4 +1,5 @@
 import ExcelJS from "exceljs";
+import JSZip from "jszip";
 import type { Datos, Meta, Ruta, SemanaCurva } from "./tipos.js";
 
 type Valor = string | number | boolean | Date | null;
@@ -143,10 +144,20 @@ function leerRutas(filasHoja: Fila[]): Ruta[] {
     .filter((r) => r.ruta && !/^(total|nota:)/i.test(r.ruta));
 }
 
+// ExcelJS falla con algunos gráficos, imágenes y comentarios. El tablero solo usa las celdas, así que se quitan antes de leer.
+const EXTRAS = ["drawing", "legacyDrawing", "picture", "hyperlinks", "tableParts"];
+
+async function soloCeldas(archivo: Buffer): Promise<ExcelJS.Buffer> {
+  const zip = await JSZip.loadAsync(archivo);
+  zip.remove("xl/drawings");
+  zip.remove("xl/worksheets/_rels");
+  return (await zip.generateAsync({ type: "nodebuffer" })) as unknown as ExcelJS.Buffer;
+}
+
 // Si falta una hoja o no trae filas, esa sección conserva los datos base
 export async function leerExcel(archivo: Buffer, base: Datos): Promise<{ datos: Datos; hojasFaltantes: string[] }> {
   const libro = new ExcelJS.Workbook();
-  await libro.xlsx.load(archivo as unknown as ExcelJS.Buffer);
+  await libro.xlsx.load(await soloCeldas(archivo), { ignoreNodes: EXTRAS });
 
   const hojasFaltantes: string[] = [];
   function leer<T>(hoja: string, convertir: (f: Fila[]) => T[], respaldo: T[]): T[] {
