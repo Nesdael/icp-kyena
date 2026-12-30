@@ -16,7 +16,7 @@ export default function Navbar({ vinculado, onSalir }: Props) {
     <header className="navbar">
       <div className="navbar-contenido">
         <NavLink to="/" className="navbar-logo">
-          <img src="/logo-riwi.png" alt="Riwi, ir al inicio" width="600" height="173" />
+          <img src="/logo-alcaldia.png" alt="Alcaldía de Barranquilla, ir al inicio" width="792" height="180" />
         </NavLink>
 
         <nav className="navbar-enlaces" aria-label="Principal">

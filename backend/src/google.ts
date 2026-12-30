@@ -49,10 +49,12 @@ async function pedirDrive(ruta: string): Promise<Response> {
 }
 
 // Sirve para una hoja de Google (se exporta como .xlsx) y para un .xlsx guardado en Drive (se descarga igual)
-export async function descargarHoja(): Promise<Buffer> {
-  const { mimeType } = (await (await pedirDrive("?fields=mimeType&supportsAllDrives=true")).json()) as { mimeType: string };
+export async function descargarHoja(): Promise<{ archivo: Buffer; nombre: string; editado: string }> {
+  const { mimeType, name, modifiedTime } = (await (await pedirDrive("?fields=mimeType,name,modifiedTime&supportsAllDrives=true")).json()) as {
+    mimeType: string; name: string; modifiedTime: string;
+  };
   const res = await pedirDrive(
     mimeType === XLSX ? "?alt=media&supportsAllDrives=true" : `/export?mimeType=${encodeURIComponent(XLSX)}`,
   );
-  return Buffer.from(await res.arrayBuffer());
+  return { archivo: Buffer.from(await res.arrayBuffer()), nombre: name, editado: modifiedTime };
 }

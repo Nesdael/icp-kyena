@@ -35,7 +35,7 @@ h2 { font-size: 18px; font-weight: 600; line-height: 1.3; }
 .navbar { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--linea); }
 .navbar-contenido { max-width: 1320px; height: 72px; margin: 0 auto; padding: 0 28px; display: flex; align-items: center; gap: 44px; }
 .navbar-logo { display: flex; }
-.navbar-logo img { width: 118px; height: auto; }
+.navbar-logo img { width: 212px; height: auto; }
 .navbar-enlaces { display: flex; gap: 4px; }
 .navbar-enlaces a { position: relative; padding: 9px 20px; color: var(--gris); font-weight: 500; text-decoration: none; }
 .navbar-enlaces a::before { content: ""; position: absolute; inset: 0; border-radius: 7px; transform: skewX(var(--inclinacion)); }
@@ -57,7 +57,7 @@ h2 { font-size: 18px; font-weight: 600; line-height: 1.3; }
 /* ---------- Entrar ---------- */
 .entrar { min-height: 100vh; display: grid; place-items: center; padding: 20px; }
 .entrar form { width: 100%; max-width: 400px; padding: 34px 32px; display: grid; gap: 18px; }
-.entrar img { width: 140px; height: auto; }
+.entrar img { width: 230px; height: auto; }
 .entrar h1 { font-size: 24px; }
 .entrar label { display: grid; gap: 6px; font-weight: 500; }
 .entrar input { min-height: 44px; padding: 0 12px; border: 1px solid var(--linea); border-radius: 8px; }
@@ -159,7 +159,7 @@ tr.actual td { background: var(--violeta-claro); }
   .dos-columnas, .programas { grid-template-columns: minmax(0, 1fr); }
   .programas { gap: 28px; }
   .navbar-contenido { height: auto; flex-wrap: wrap; padding: 12px 16px 8px; gap: 8px 12px; }
-  .navbar-logo img { width: 98px; }
+  .navbar-logo img { width: 158px; }
   .navbar-enlaces { order: 3; width: 100%; justify-content: space-between; }
   .navbar-enlaces a { padding: 9px 12px; }
   .pagina { padding: 22px 16px 48px; }

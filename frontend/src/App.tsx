@@ -14,10 +14,13 @@ const TITULOS: Record<string, string> = {
   "/curva": "Curva de 8 semanas",
 };
 
+const fechaHora = (iso: string) => new Date(iso).toLocaleString("es-CO", { dateStyle: "medium", timeStyle: "short" });
+
 function textoFuente(t: Tablero): string {
   if (!t.vinculado) return `Datos base del ${fechaLarga(t.datos.meta.cutoffDate)}. Falta vincular la hoja de Google.`;
   if (!t.leido) return "Sin conexión con la hoja vinculada.";
-  return `Google Sheets, leído el ${new Date(t.leido).toLocaleString("es-CO", { dateStyle: "medium", timeStyle: "short" })}`;
+  const edicion = t.editado ? `editado el ${fechaHora(t.editado)}, ` : "";
+  return `${t.archivo}, ${edicion}leído el ${fechaHora(t.leido)}`;
 }
 
 export default function App() {

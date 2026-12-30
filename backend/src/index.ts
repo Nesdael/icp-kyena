@@ -17,15 +17,20 @@ if (process.env.NODE_ENV === "production" && !conClave) {
 }
 
 const base = JSON.parse(await readFile("src/datos-base.json", "utf-8")) as Datos;
-let tablero: Tablero = { datos: base, vinculado: hayGoogle, leido: null, hojasFaltantes: [], error: null, conClave };
+let tablero: Tablero = { datos: base, vinculado: hayGoogle, archivo: null, editado: null, leido: null, hojasFaltantes: [], error: null, conClave };
 let proximaLectura = 0;
 let lectura: Promise<void> | null = null;
 
 async function leerHoja(): Promise<void> {
   try {
+    const { archivo, nombre, editado } = await descargarHoja();
+    const leida = await leerExcel(archivo, base);
+    if (editado !== tablero.editado) {
+      const m = leida.datos.meta;
+      console.log(`Hoja leída: ${nombre}, editada ${editado}. Conectados ${m.conectadosActual}, registrados ${m.usuariosRegistrados}, activos ${m.activosMoodleActual}, inscritos ${m.usuariosInscritosCurso}`);
+    }
     tablero = {
-      ...(await leerExcel(await descargarHoja(), base)),
-      vinculado: true, leido: new Date().toISOString(), error: null, conClave,
+      ...leida, vinculado: true, archivo: nombre, editado, leido: new Date().toISOString(), error: null, conClave,
     };
   } catch (e) {
     // Se conservan los últimos datos buenos y se avisa en la página

@@ -22,8 +22,11 @@ export default function Entrar({ onEntrar }: { onEntrar: () => void }) {
   return (
     <main className="entrar">
       <form className="panel" onSubmit={enviar}>
-        <img src="/logo-riwi.png" alt="Riwi" width="600" height="173" />
-        <h1>Internet con Propósito</h1>
+        <img src="/logo-alcaldia.png" alt="Alcaldía de Barranquilla" width="792" height="180" />
+        <div>
+          <h1>Internet con Propósito</h1>
+          <p className="nota">Contrato 027-2026, operado por Riwi y <span style={{ whiteSpace: "nowrap" }}>K-YENA</span></p>
+        </div>
         <label>
           Contraseña del equipo
           <input type="password" autoComplete="current-password" required autoFocus value={clave} onChange={(e) => setClave(e.target.value)} />

@@ -54,6 +54,8 @@ export interface Datos {
 export interface Tablero {
   datos: Datos;
   vinculado: boolean; // true si hay una hoja de Google configurada
+  archivo: string | null;
+  editado: string | null; // última edición de la hoja de Google
   leido: string | null; // fecha y hora ISO de la última lectura
   hojasFaltantes: string[];
   error: string | null;
